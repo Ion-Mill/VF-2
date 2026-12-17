@@ -1,4 +1,4 @@
-"""순수 길 본 답변 모델 선택 PURE_MODEL 시험 (2026-10-19). 기획: 261003_창민/Haiku_전환_기획_20261019.md
+"""순수 길 본 답변 모델 선택 PURE_MODEL 시험 (2026-10-19). 기획: <작업 폴더>/Haiku_전환_기획_20261019.md
 
 앱 외부 요청(채팅)의 모델은 늘 Sonnet 5.5였다. PURE_MODEL로 **순수 길 본 답변(작업 이름 pure_answer, PURE_RETRY의 두 번째 호출 포함)만** 다른 모델로 부른다.
 **코드 기본은 Haiku 5.5**(사용자 결정 2026-10-19): PURE_MODEL 줄이 없으면 `claude-haiku-5-5`, 줄이 있고 비어 있거나(`PURE_MODEL=`) `claude-sonnet-5-5`면 Sonnet(예전 동작).
