@@ -60,3 +60,6 @@ coverage/
 11_automotive/docs/**/*.json
 11_automotive/analysis/text/
 11_automotive/data/haas_ngc_mtconnect/
+
+# Claude Code 작업 폴더(워크트리): 개인 작업 공간이라 저장소에 올리지 않음 (2026-12-17)
+.claude/worktrees/
